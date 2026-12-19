@@ -24,3 +24,6 @@ def change_name(prefix):
         return prefix + habit.name
 
     return change
+
+def filter_not_done():
+    return filter_done(False)
