@@ -23,6 +23,9 @@ class Habit:
         """Отметить привычку выполненной."""
         self.__done = True
 
+    def is_done(self):
+        return self.__done
+
     def __str__(self):
         if self.__done:
             status = "Выполнено"
