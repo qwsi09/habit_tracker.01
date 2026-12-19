@@ -4,6 +4,7 @@ import logging
 def setup_logger(verbose=False):
     logger = logging.getLogger()
     logger.setLevel(logging.DEBUG)
+    logger.info("Настройка логирования выполнена")
 
     logger.handlers.clear()
 
