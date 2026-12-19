@@ -51,3 +51,7 @@ def test_tracker_iteration():
     tracker = HabitTracker()
     tracker.add_habit(Habit(1, "Читать"))
     assert len(list(tracker)) == 1
+
+def test_habit_is_done():
+    habit = Habit(1, "Читать", True)
+    assert habit.is_done() is True
