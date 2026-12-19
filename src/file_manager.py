@@ -15,6 +15,9 @@ def load_data(file_name):
 
 def save_data(file_name, habits):
     """Сохранить привычки в JSON."""
+    if not isinstance(habits, list):
+        raise ValueError("Данные должны быть списком")
+
     file_path = Path(file_name)
 
     file_path.parent.mkdir(parents=True, exist_ok=True)
